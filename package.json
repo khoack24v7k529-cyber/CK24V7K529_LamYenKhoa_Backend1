@@ -1,0 +1,24 @@
+{
+  "name": "ck24v7k529_lamyenkhoa_backend1",
+  "version": "1.0.0",
+  "description": "Contactbook Backend",
+  "homepage": "https://github.com/khoack24v7k529-cyber/CK24V7K529_LamYenKhoa_Backend1#readme",
+  "bugs": {
+    "url": "https://github.com/khoack24v7k529-cyber/CK24V7K529_LamYenKhoa_Backend1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khoack24v7k529-cyber/CK24V7K529_LamYenKhoa_Backend1.git"
+  },
+  "license": "ISC",
+  "author": "Lam Yen Khoa",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
